@@ -9,7 +9,6 @@
             <title>0.11.1</title>
             <pubDate>Mon, 28 Dec 2026 02:57:43 -0700</pubDate>
             <link>https://github.com/timaholic/liverack-releases/releases</link>
-            <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>0.11.1</sparkle:version>
             <sparkle:shortVersionString>0.11.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
