@@ -6,6 +6,25 @@
         <description>LiveRack updates</description>
         <language>en</language>
         <item>
+            <title>0.11.1</title>
+            <pubDate>Mon, 28 Dec 2026 02:57:43 -0700</pubDate>
+            <link>https://github.com/timaholic/liverack-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>0.11.1</sparkle:version>
+            <sparkle:shortVersionString>0.11.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="plain-text"><![CDATA[LiveRack 0.11.1
+
+• The fader and meters on each chain are up to half again as tall. They grow with the window, and keep room for the plugins above them.
+
+This release changes nothing about audio, routing or your saved shows.
+
+Needs macOS 26. Apple-silicon Macs only.
+]]></description>
+            <enclosure url="https://github.com/timaholic/liverack-releases/releases/download/v0.11.1/LiveRack-0.11.1.dmg" length="5865587" type="application/octet-stream" sparkle:edSignature="POYmAQfaUtgf97NWkUEdqbnvUQWSU5ZOtW0wvvvPELtH3LgEMBsLrOqWN514LAcKtajbpk48PiYGMNxdFO+tBA=="/>
+        </item>
+        <item>
             <title>0.11.0</title>
             <pubDate>Mon, 28 Dec 2026 00:45:03 -0700</pubDate>
             <link>https://github.com/timaholic/liverack-releases/releases</link>
