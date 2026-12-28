@@ -6,6 +6,51 @@
         <description>LiveRack updates</description>
         <language>en</language>
         <item>
+            <title>0.11.0</title>
+            <pubDate>Mon, 28 Dec 2026 00:45:03 -0700</pubDate>
+            <link>https://github.com/timaholic/liverack-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>0.11.0</sparkle:version>
+            <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="plain-text"><![CDATA[LiveRack 0.11.0
+
+A new console, built for touch. This version needs macOS 26.
+
+LiveRack 0.10.0 stays available for Macs on macOS 13 to 25.
+
+New
+
+• A new look. The console is rebuilt as a native macOS 26 app, in Gainware green over glass.
+• Touch Size. One switch makes every control big enough for a finger.
+• Plugins open beside the rack, in their own place in the window, instead of in floating windows.
+• Chain colors, icons and big names, so chains are easy to tell apart.
+• Undo and redo for changes to the rack, and Show Lock to stop changes mid-show.
+• Load, dropouts and tempo are always in the top bar.
+• Move plugins between chains, select several chains at once, and see what a snapshot changed.
+• List, set and MIDI-learn a plugin's own controls.
+• MIDI faders for levels. OSC and Bitfocus Companion control for the rack.
+• A and B patches: two sets of inputs and outputs for the whole rack.
+• Double-tap a fader or trim to set it to 0 dB.
+
+Safer on a show
+
+• Mute, bypass, insert and remove no longer click.
+• Snapshots are safe to recall mid-show.
+• LiveRack counts dropouts and gets audio back after an interface is lost.
+• Chains are spread across the performance cores.
+• Session files have names, and earlier versions are kept.
+
+Before you use it on a show
+
+Run your whole rack, with your own plugins, for the length of a show first.
+
+Apple-silicon Macs only.
+]]></description>
+            <enclosure url="https://github.com/timaholic/liverack-releases/releases/download/v0.11.0/LiveRack-0.11.0.dmg" length="5865515" type="application/octet-stream" sparkle:edSignature="ItzJf593ceXfcxfKMZELgE9gOfw3Kj6sWRQoaLb3ejh9TR/y4vqGjBaoF4QrN4khxKN0go2PSMiLkNBloiY6BQ=="/>
+        </item>
+        <item>
             <title>0.10.0</title>
             <pubDate>Tue, 22 Dec 2026 21:26:15 -0700</pubDate>
             <link>https://github.com/timaholic/liverack-releases/releases</link>
